@@ -1,0 +1,91 @@
+<form>
+    <table border="1" width="100%" cellpadding="12" cellspacing="0" bordercolor="#dddddd">
+        <tr bgcolor="#f5f5f5">
+            <td colspan="2"><b>สมัครสมาชิก</b></td>
+        </tr>
+        <tr>
+            <td width="20%" align="left">ประเภทการสมัคร :</td>
+            <td>
+                <input type="radio" id="online" name="reg_type" value="online" checked required>
+                <label for="online">ออนไลน์</label>
+                <input type="radio" id="wholesale" name="reg_type" value="wholesale">
+                <label for="wholesale">ขายส่ง</label>
+            </td>
+        </tr>
+        <tr>
+            <td align="left"><label for="firstname">ชื่อ :</label></td>
+            <td><input type="text" id="firstname" name="firstname" size="50" placeholder="เพิ่มข้อมูลชื่อ" required></td>
+        </tr>
+        <tr>
+            <td align="left"><label for="lastname">นามสกุล :</label></td>
+            <td><input type="text" id="lastname" name="lastname" size="50" placeholder="เพิ่มข้อมูลนามสกุล" required></td>
+        </tr>
+        <tr>
+    <td align="left"><label for="person_type">ประเภทบุคคล :</label></td>
+    <td>
+        <select id="person_type" name="person_type">
+            <option value="individual">บุคคลธรรมดา</option>
+            <option value="corporate">นิติบุคคล</option>
+        </select>
+    </td>
+</tr>
+        <tr>
+            <td align="left"><label for="phone">เบอร์โทรศัพท์</label><br></td>
+            <td><input type="tel" id="phone" name="phone"
+                    placeholder="0800000000" pattern="0[0-9]{9}"
+                    title="ตัวเลข 10 หลัก ขึ้นต้นด้วย 0"
+        </tr>
+        <tr>
+            <td align="left"><label for="email">อีเมล :</label></td>
+            <td><input type="email" id="email" name="email" size="50" placeholder="เพิ่มข้อมูลอีเมล" required></td>
+        <tr>
+            <td align="left"><label for="email">ยืนยันเมล :</label></td>
+            <td><input type="email" id="email" name="email" size="50" placeholder="ยืนยันอีเมล" required></td>
+        </tr>
+        <tr>
+            <td align="left"><label for="password">รหัสผ่าน :</label></td>
+            <td><input type="password" id="password" name="password" size="50" placeholder="เพิ่มข้อมูลรหัสผ่าน" required></td>
+        </tr>
+        <tr>
+            <td align="left"><label for="password">ยืนยันรหัสผ่าน :</label></td>
+            <td><input type="password" id="password" name="password" size="50" placeholder="ยืนยันรหัสผ่าน" required></td>
+        </tr>
+        <tr>
+            <td align="left">เพศ :</td>
+            <td>
+                <input type="radio" id="male" name="gender" value="male" required>
+                <label for="male">ชาย</label>
+                <input type="radio" id="female" name="gender" value="female">
+                <label for="female">หญิง</label>
+            </td>
+            <tr>
+                <td align="left"><label for="birthdate">วันเกิด :</label></td>
+                <td><input type="date" id="birthdate" name="birthdate"
+                    min="1950-01-01" max="2010-12-31"></td>
+        </tr>
+            </td>
+        </tr>
+        <tr>
+    <td align="left" valign="top"><label for="bio">เงื่อนไขข้อตกลง :</label></td>
+    <td>
+        <textarea id="bio" name="bio" rows="4" cols="50" maxlength="300" placeholder="ไม่เกิน 300 ตัวอักษร"></textarea>
+    </td>
+</tr>
+        <tr>
+            <tr>
+    <td></td>
+    <td>
+        <input type="checkbox" id="accept" name="accept" required>
+        <label for="accept">ยอมรับข้อตกลงในการใช้บริการของ เว็บไซต์ Theeranan.th.com</label>
+    </td>
+</tr> 
+    <tr>
+    <td></td>
+    <td>
+        <button type="submit">สมัครสมาชิก</button>
+        <button type="reset">ยกเลิกข้อมูล</button>
+    </td>
+</tr>
+        </tr>
+    </table>
+</form>
